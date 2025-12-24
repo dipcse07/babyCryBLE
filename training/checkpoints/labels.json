@@ -1,0 +1,7 @@
+{
+  "hungry": 0,
+  "burping": 1,
+  "belly_pain": 2,
+  "sleepy": 3,
+  "discomfort": 4
+}

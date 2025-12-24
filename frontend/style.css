@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.app {
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+}
+
+#mood {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+#confidence {
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.bar {
+  margin-top: 15px;
+  height: 12px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#barFill {
+  height: 100%;
+  width: 0%;
+  background: #00ffcc;
+  transition: width 0.5s;
+}
+
+.status {
+  margin-top: 12px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Mood colors */
+.hungry { background: rgba(255, 87, 87, 0.4); }
+.sleepy { background: rgba(87, 181, 255, 0.4); }
+.discomfort { background: rgba(255, 165, 0, 0.4); }
+.burping { background: rgba(147, 255, 87, 0.4); }
+.belly_pain { background: rgba(255, 0, 170, 0.4); }
+.waiting { background: rgba(255,255,255,0.15); }

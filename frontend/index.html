@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Baby Cry Monitor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>👶 Baby Cry Monitor</h1>
+
+    <div id="card" class="card waiting">
+      <div id="mood">Waiting…</div>
+      <div id="confidence">—</div>
+
+      <div class="bar">
+        <div id="barFill"></div>
+      </div>
+    </div>
+
+    <p class="status" id="status">Connecting to server…</p>
+  </div>
+
+  <audio id="alertSound" src="assets/alert.mp3"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
